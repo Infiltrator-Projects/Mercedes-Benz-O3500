@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz O 3500](previewimage.png)
 
+## History
+
+In 1949 Mercedes-Benz developed a new bonneted bus at Sindelfingen. Its mechanical foundation came from the same programme that produced the L 3250 and L 3500 trucks. The driver sat behind a long bonnet containing the OM 312 six-cylinder diesel, with a broad grille and separate front wings giving the bus a strong family resemblance to its freight-carrying relatives.
+
+By 1951 complete **O 3500** buses were being built at Mannheim. The move helped establish the plant as a centre of Mercedes-Benz bus production. The conventional arrangement gave a mechanic access to the engine from outside, though it also used up several feet of road length before the first passenger seat.
+
+City and interurban operators made different use of the space behind the driver. A passenger trailer offered another solution to peak demand, allowing an operator to increase capacity on a busy journey while keeping the same powered vehicle.
+
 ## Installation
 
 1. [Download 900103500.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O3500/raw/refs/heads/main/production/900103500.zip).
