@@ -1,0 +1,97 @@
+{
+  "pack": "O3500",
+  "id": "900103500",
+  "repo": "Mercedes-Benz-O3500",
+  "vehicles": {
+    "bm312_o3500_city_bus": {
+      "name": "Mercedes-Benz O 3500 (312) - City Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 3500 (312) - City Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 82",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 5.1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 45",
+        "$AVAILABLE 1949 1955",
+        "$COUNTRY 39005"
+      ],
+      "count": 5,
+      "speed": 82.0,
+      "siren": false,
+      "paint": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    "bm312_o3500_intercity_bus": {
+      "name": "Mercedes-Benz O 3500 (312) - Intercity Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 3500 (312) - Intercity Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 82",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 5.1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 37",
+        "$AVAILABLE 1949 1955",
+        "$COUNTRY 39005"
+      ],
+      "count": 5,
+      "speed": 82.0,
+      "siren": false,
+      "paint": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    "bm312_o3500_bus_with_trailer": {
+      "name": "Mercedes-Benz O 3500 (312) - Bus with Trailer",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$LODJOINT1 lod_joint.nmf",
+        "$NAME_STR \"Mercedes-Benz O 3500 (312) - Bus with Trailer\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 82",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 7.1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 80",
+        "$JOINT joint.nmf 0.05 0",
+        "$AVAILABLE 1949 1955",
+        "$COUNTRY 39005"
+      ],
+      "count": 5,
+      "speed": 82.0,
+      "siren": false,
+      "paint": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "tags": [
+    "0"
+  ],
+  "title": "Mercedes-Benz O 3500",
+  "note": "The city and intercity coaches have different door layouts. The third combination includes a drawbar passenger trailer with its own distance model. The separate bonnet, wing arches and split windscreen reflect the truck-based layout.",
+  "gears": 5,
+  "rpm": 21
+}
