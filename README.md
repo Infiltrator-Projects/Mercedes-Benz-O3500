@@ -14,8 +14,8 @@ City and interurban operators made different use of the space behind the driver.
 
 ## Installation
 
-1. [Download 900103500.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O3500/raw/refs/heads/main/production/900103500.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900103500.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-O3500/raw/refs/heads/main/production/900103500.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900103500/workshopconfig.ini`.
 
 ## Vehicles

@@ -1,0 +1,39 @@
+{
+  "kind": "bus",
+  "map": {
+    "bm312_o3500_city_bus": "o3500",
+    "bm312_o3500_intercity_bus": "o3500",
+    "bm312_o3500_bus_with_trailer": "o3500"
+  },
+  "profiles": {
+    "o3500": {
+      "side": [
+        104,
+        96,
+        37,
+        92,
+        41,
+        76,
+        60,
+        73,
+        67,
+        58,
+        77,
+        53,
+        179,
+        53,
+        190,
+        55,
+        198,
+        63,
+        203,
+        74,
+        204,
+        94
+      ],
+      "references": [
+        "https://www.edle-oldtimer.de/mercedes-benz-o-3500"
+      ]
+    }
+  }
+}
